@@ -133,9 +133,11 @@ COVID-19로 인해 비대면 컨텐츠의 중요성이 강조되며 가상현실
 ## 예산
 
 - 1차 교보재 신청
+
   ![image](https://user-images.githubusercontent.com/45550607/142354717-4a7a78e8-1eda-4f26-8f80-fa253fc13fb7.png)
 
 - 2차 교보재 신청
+
   ![image](https://user-images.githubusercontent.com/45550607/142354730-a9fd1f6b-bcb2-40c7-90e6-c91d825fe992.png)
 
 <br><br>
